@@ -1,0 +1,16 @@
+flask==3.0.3
+pandas>=2.2.3
+scikit-learn>=1.5.2
+sqlalchemy==2.0.31
+pymysql==1.1.1
+python-dotenv==1.0.1
+vaderSentiment==3.3.2
+requests==2.32.3
+flask==3.0.3
+pandas>=2.2.3
+scikit-learn>=1.5.2
+sqlalchemy==2.0.31
+pymysql==1.1.1
+python-dotenv==1.0.1
+vaderSentiment==3.3.2
+requests==2.32.3
